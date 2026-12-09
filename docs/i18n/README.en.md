@@ -11,8 +11,7 @@ R3M0R5E is a directory of public projects by [remorser58](https://github.com/rem
 - [Dotomation](https://github.com/remorser58/dotomation): Python tools for coordinating Dots agents, direct mail, progress records, and task loops.
 - [Gemination](https://github.com/remorser58/gemination): a local MCP server, Studio UI, and model gateway for Gemini-related workflows.
 - [React Design System Skill](https://github.com/remorser58/react-design-system-skill): agent guidance, templates, and auditing for React design systems.
-- [Remorsearch UX QA](https://github.com/remorser58/remorsearch_UX_QA): UI checks, screenshot evidence, accessibility, and public-source UX research.
-- [Remorswarm UX QA](https://github.com/remorser58/Remorswarm_UX_QA_Skill): persona-driven research, task replay, scoped fixes, and evidence validation.
+- [Remorswarm UX QA](https://github.com/remorser58/Remorswarm_UX_QA_Skill): UX research, persona-driven QA, task replay, scoped UI fixes, and evidence validation.
 
 ## Getting started
 

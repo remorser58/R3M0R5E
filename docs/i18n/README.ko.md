@@ -11,8 +11,7 @@ R3M0R5E는 [remorser58](https://github.com/remorser58)의 공개 프로젝트를
 - [Dotomation](https://github.com/remorser58/dotomation): Dots 에이전트 협업, 직통 우편, 진행 기록과 작업 루프용 Python 도구.
 - [Gemination](https://github.com/remorser58/gemination): Gemini 관련 작업의 로컬 MCP 서버, Studio UI와 모델 게이트웨이.
 - [React Design System Skill](https://github.com/remorser58/react-design-system-skill): React 디자인 시스템용 에이전트 지침·템플릿·감사 도구.
-- [Remorsearch UX QA](https://github.com/remorser58/remorsearch_UX_QA): UI 검사, 스크린샷 증거, 접근성과 공개 출처 UX 조사.
-- [Remorswarm UX QA](https://github.com/remorser58/Remorswarm_UX_QA_Skill): 페르소나 기반 조사, 과업 재실행, 범위가 정해진 수정과 증거 검증.
+- [Remorswarm UX QA](https://github.com/remorser58/Remorswarm_UX_QA_Skill): UX 리서치, 페르소나 기반 QA, 과업 재실행, 범위를 정한 UI 수정과 근거 검증.
 
 ## 시작하기
 
