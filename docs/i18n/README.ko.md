@@ -16,7 +16,7 @@ R3M0R5E는 [remorser58](https://github.com/remorser58)의 공개 프로젝트를
 
 ## 시작하기
 
-위에서 목적에 맞는 프로젝트를 선택하고 해당 README의 요구사항·설치·라이선스·제약을 읽으세요. [포크를 포함한 전체 공개 저장소](https://github.com/remorser58?tab=repositories&type=public)도 확인할 수 있습니다.
+위에서 목적에 맞는 프로젝트를 선택하고 해당 README의 요구사항·설치·라이선스·제약을 읽으세요. [직접 만든 공개 저장소 목록](https://github.com/search?q=user%3Aremorser58+is%3Apublic+fork%3Afalse&type=repositories)도 확인할 수 있습니다.
 
 ## 지원 범위와 제약
 

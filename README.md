@@ -15,6 +15,6 @@ A directory of public projects and their documentation. Each project maintains i
 | [Remorsearch UX QA](https://github.com/remorser58/remorsearch_UX_QA) | UI checks, screenshot evidence, accessibility, and public-source UX research. |
 | [Remorswarm UX QA](https://github.com/remorser58/Remorswarm_UX_QA_Skill) | Persona-driven research, task replay, scoped fixes, and evidence validation. |
 
-[Browse all public repositories, including forks](https://github.com/remorser58?tab=repositories&type=public).
+[Browse original public repositories](https://github.com/search?q=user%3Aremorser58+is%3Apublic+fork%3Afalse&type=repositories).
 
 This directory does not install or run the linked projects. Read each project's documented status and limitations before use.

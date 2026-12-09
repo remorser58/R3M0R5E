@@ -16,7 +16,7 @@ R3M0R5E は [remorser58](https://github.com/remorser58) の公開プロジェク
 
 ## はじめに
 
-目的に合うプロジェクトを選び、必要な環境、設定、ライセンス、制限をその README で確認してください。[フォークを含む公開リポジトリ一覧](https://github.com/remorser58?tab=repositories&type=public) も参照できます。
+目的に合うプロジェクトを選び、必要な環境、設定、ライセンス、制限をその README で確認してください。[公開オリジナルリポジトリ一覧](https://github.com/search?q=user%3Aremorser58+is%3Apublic+fork%3Afalse&type=repositories) も参照できます。
 
 ## 対応範囲と制限
 

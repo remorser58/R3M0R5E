@@ -16,7 +16,7 @@ R3M0R5E is a directory of public projects by [remorser58](https://github.com/rem
 
 ## Getting started
 
-Choose a project above and read its README for prerequisites, setup, license, and limitations. Browse the [full public repository list, including forks](https://github.com/remorser58?tab=repositories&type=public).
+Choose a project above and read its README for prerequisites, setup, license, and limitations. Browse the [original public repository list](https://github.com/search?q=user%3Aremorser58+is%3Apublic+fork%3Afalse&type=repositories).
 
 ## Support and limits
 

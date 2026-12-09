@@ -16,7 +16,7 @@ R3M0R5E 是 [remorser58](https://github.com/remorser58) 的公开项目导航目
 
 ## 开始使用
 
-选择符合目标的项目，并在其 README 中查看环境要求、设置、许可证和限制。也可以浏览 [包括分支在内的全部公开仓库](https://github.com/remorser58?tab=repositories&type=public)。
+选择符合目标的项目，并在其 README 中查看环境要求、设置、许可证和限制。也可以浏览 [原创公开仓库列表](https://github.com/search?q=user%3Aremorser58+is%3Apublic+fork%3Afalse&type=repositories)。
 
 ## 支持范围与限制
 
